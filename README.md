@@ -11,18 +11,35 @@
 
 ---
 
-<h3><img src="https://raw.githubusercontent.com/Shakil-Ahmmed8882/Shakil-Ahmmed8882/main/assets/icons/glass/user.svg" width="26" align="top" />&nbsp; Hi, I'm Shakil</h3>
+<h1><img src="https://raw.githubusercontent.com/Shakil-Ahmmed8882/Shakil-Ahmmed8882/main/assets/icons/glass/user.svg" width="26" align="top" />&nbsp; About </h1>
 
-**AI-powered Full-Stack Developer** · 3+ years building production Next.js & Node.js applications. Spec-driven, AI-assisted development, automated testing, high-velocity shipping.
+I'm a Full-Stack Developer with 3+ years across 3 companies.<br/>
+I help teams accelerate software delivery with AI, backed by strong human review.<br/>
+My top 3 qalifications include: communication & collaboration, decomposing big problems into smaller slices, and continuous learning.
 
-I care about clean architecture, smooth interactions, and shipping work that actually feels good to use.
+I've spoken with 1,000+ people on Clubhouse, and in developer communities.<br/>
+In Phitron's problem-solving club, I've competed in contests on Codeforces, <br/>
+CodeChef and LeetCode alongside many other problem solvers,with 188 problems solved and a CodeChef 2★ rating.
 
-📫 **shakilahmmed8882@gmail.com** &nbsp;·&nbsp; 📍 **Bangladesh (Remote)**
+I was successful team leader twice in Programming Hero bootcamps,I guide interns, juniors <br/>
+and I collaborate cross-functionally with mobile teams, DevOps, management, tech leads, designers, QA, <br/> project managers and GMs.I think on papers & move them into execution slices.
 
-<h2><img src="https://raw.githubusercontent.com/Shakil-Ahmmed8882/Shakil-Ahmmed8882/main/assets/icons/glass/brain.svg" width="26" align="top" />&nbsp; About</h2>
+<h4>Here's a little glimpse of my contributions:</h4> 
 
-Web developer with 3+ years of production experience, currently building Next.js / React / TypeScript apps for a US hospitality client at SpaceCats Tech.
-Spec-driven, AI-assisted development with Claude Code - planning to execution loops, automated testing, high-velocity shipping. Exploring RAG & LLM app development, backed by 188+ solved problems and structured problem decomposition.
+- Food ordering platform, 70+ restaurants. It started as a WordPress site that couldn't scale.<br/>
+  We rebuilt the whole thing with Drizzle, and I reorganized the front end in React with a proper architecture. <br/>
+  70+ restaurants now run on it, and we keep adding features like a custom points system.<br/> 
+  I was the largest contributor on both the front end and the back end.
+- Internal operations app, US company.<br/>
+  The app had gone years without a production release. In 1 month, we shipped<br/>
+  a major module from scratch, using AI effectively and working in 4 structured slices.<br/>
+  It includes scheduling (live in production), attendance, reports,<br/>
+  a multi-location dashboard, role-based access control and the AI assistant front end.
+- My own projects.<br/>
+  A restaurant management system, a content automation platform, FixMate and more.<br/>
+  Explore them on my [portfolio](https://shakil8882-portfolio.vercel.app/).
+
+
 
 <h1><img src="https://raw.githubusercontent.com/Shakil-Ahmmed8882/Shakil-Ahmmed8882/main/assets/icons/glass/code.svg" width="30" align="top" />&nbsp; Stacks:</h1>
 
