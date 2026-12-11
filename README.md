@@ -1,7 +1,8 @@
 <!-- BANNER -->
-<img src="https://i.ibb.co/CSN56Db/banner-1.png" alt="Banner" style="width:100%">
+<!-- <img src="https://i.ibb.co/CSN56Db/banner-1.png" alt="Banner" style="width:100%"> -->
+ <img src="https://i.ibb.co.com/LzBLRHF0/Developer-Tech-Stack-Banner.png" alt="Banner" style="width:100%">
 
-<p align="center">
+<p align="left">
   <a href="https://shakil8882-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/shakil--ahmmed/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:shakilahmmed8882@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -76,7 +77,7 @@ and I collaborate cross-functionally with mobile teams, DevOps, management, tech
 
 <h3><img src="https://raw.githubusercontent.com/Shakil-Ahmmed8882/Shakil-Ahmmed8882/main/assets/icons/glass/link.svg" width="26" align="top" />&nbsp; Connect</h3>
 
-<p align="center">
+<p align="left">
   <a href="https://shakil8882-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white" /></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/shakil--ahmmed/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>&nbsp;&nbsp;
   <a href="https://github.com/Shakil-Ahmmed8882"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;&nbsp;
