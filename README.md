@@ -87,4 +87,4 @@ and I collaborate cross-functionally with mobile teams, DevOps, management, tech
   <a href="https://medium.com/@shakilahmmed8882"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" /></a>
 </p>
 
-<sub>📌 Open to remote opportunities · full-stack, front-end & back-end roles · Next.js / Node / TypeScript teams.</sub>
+
