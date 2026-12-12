@@ -75,7 +75,7 @@ and I collaborate cross-functionally with mobile teams, DevOps, management, tech
 
 ---
 
-<h3><img src="https://raw.githubusercontent.com/Shakil-Ahmmed8882/Shakil-Ahmmed8882/main/assets/icons/glass/link.svg" width="26" align="top" />&nbsp; Connect</h3>
+<h1><img src="https://raw.githubusercontent.com/Shakil-Ahmmed8882/Shakil-Ahmmed8882/main/assets/icons/glass/link.svg" width="26" align="top" />&nbsp; Connect</h1>
 
 <p align="left">
   <a href="https://shakil8882-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white" /></a>&nbsp;&nbsp;
